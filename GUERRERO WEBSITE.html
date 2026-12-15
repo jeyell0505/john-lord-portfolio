@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOHN LORD | Reel &amp; Motion Graphics Editor Portfolio</title>
+
+    <!-- Google Search & SEO Optimization -->
+    <meta name="description" content="Official video editing portfolio of John Lord — Reel &amp; Motion Graphics Editor specializing in high-retention vertical edits, YouTube Shorts, kinetic typography, and custom motion graphics.">
+    <meta name="keywords" content="John Lord, John Lord video editor, Reel Motion Graphics Editor, Motion Graphics Portfolio, YouTube Shorts Editor, Kinetic Typography, Video Editing Portfolio">
+    <meta name="author" content="John Lord">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="googlebot" content="index, follow">
+
+    <!-- Open Graph / Social Link Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="JOHN LORD | Reel &amp; Motion Graphics Editor">
+    <meta property="og:description" content="High-retention vertical edits, kinetic typography, and custom motion graphics crafted for creators and brands.">
+    <meta property="og:image" content="https://i.ytimg.com/vi/4v7YBFrgpM0/hqdefault.jpg">
+
+    <!-- Twitter / X Preview Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JOHN LORD | Reel &amp; Motion Graphics Editor">
+    <meta name="twitter:description" content="High-retention vertical edits, kinetic typography, and custom motion graphics crafted for creators and brands.">
+    <meta name="twitter:image" content="https://i.ytimg.com/vi/4v7YBFrgpM0/hqdefault.jpg">
+
+    <!-- Structured Data (JSON-LD) for Google Rich Results -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "John Lord",
+      "jobTitle": "Reel & Motion Graphics Editor",
+      "email": "mailto:jeyell0505@gmail.com",
+      "description": "High-retention vertical video editor and motion graphics designer specializing in YouTube Shorts, Reels, and kinetic typography.",
+      "sameAs": [
+        "https://www.instagram.com/jxy.el/",
+        "https://discord.com/users/870540217696796712"
+      ],
+      "knowsAbout": [
+        "Motion Graphics",
+        "Video Editing",
+        "YouTube Shorts",
+        "Instagram Reels",
+        "Kinetic Typography",
+        "After Effects",
+        "Premiere Pro"
+      ]
+    }
+    </script>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for crisp UI & software icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        studio: {
+                            bg: '#0A0A0C',
+                            surface: '#141418',
+                            elevated: '#1C1C22',
+                            border: 'rgba(255, 255, 255, 0.08)',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --accent-primary: #7C3AED;
+            --accent-secondary: #C084FC;
+            --accent-glow: rgba(124, 58, 237, 0.4);
+        }
+
+        body {
+            background-color: #0A0A0C;
+            color: #F4F4F6;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .bg-accent {
+            background-color: var(--accent-primary);
+        }
+
+        .text-accent {
+            color: var(--accent-secondary);
+        }
+
+        .border-accent {
+            border-color: var(--accent-primary);
+        }
+
+        .glow-accent {
+            box-shadow: 0 10px 30px -5px var(--accent-glow);
+        }
+
+        .moody-purple-hero {
+            background:
+                radial-gradient(circle at 12% 10%, rgba(233, 213, 255, 0.28) 0%, transparent 44%),
+                radial-gradient(circle at 88% 18%, rgba(192, 132, 252, 0.24) 0%, transparent 48%),
+                radial-gradient(ellipse at 52% 48%, rgba(109, 40, 217, 0.58) 0%, rgba(59, 7, 100, 0.85) 56%, #0A0A0C 100%),
+                #0A0A0C;
+        }
+
+        .studio-grid {
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        .video-card {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(192, 132, 252, 0.45);
+            box-shadow: 0 20px 40px -15px rgba(124, 58, 237, 0.35);
+        }
+
+        .video-card:hover .play-orb {
+            transform: scale(1.08);
+            background-color: var(--accent-primary);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        @keyframes eqPulse {
+            0%, 100% { height: 4px; }
+            50% { height: 14px; }
+        }
+
+        .eq-bar {
+            animation: eqPulse 0.9s ease-in-out infinite;
+        }
+        .eq-bar:nth-child(2) { animation-delay: 0.2s; }
+        .eq-bar:nth-child(3) { animation-delay: 0.4s; }
+        .eq-bar:nth-child(4) { animation-delay: 0.15s; }
+    </style>
+</head>
+<body class="antialiased selection:bg-purple-600 selection:text-white">
+
+    <!-- STICKY GLASS HEADER -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-[#0A0A0C]/75 backdrop-blur-xl border-b border-white/[0.06]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Brand Wordmark -->
+            <a href="#" class="font-display font-extrabold text-base sm:text-lg tracking-wider text-white hover:text-purple-300 transition-colors">
+                JOHN LORD
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
+                <a href="#work" class="hover:text-white transition-colors">Video Showcase</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="#work" class="md:hidden px-3 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-zinc-200 text-xs font-medium transition-all">
+                    Reels
+                </a>
+                <a href="#contact" class="px-4 sm:px-5 py-2.5 rounded-xl bg-accent hover:brightness-110 text-white text-xs sm:text-sm font-semibold transition-all shadow-lg">
+                    Hire Me
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. MOODY PURPLE GRADIENT HERO BANNER -->
+    <section class="relative pt-24 pb-14 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 moody-purple-hero overflow-hidden">
+        <!-- Soft Organic Light Diffusion -->
+        <div class="pointer-events-none absolute -top-24 -right-20 w-[280px] sm:w-[420px] lg:w-[520px] h-[240px] sm:h-[340px] lg:h-[420px] rounded-full bg-purple-200/25 blur-[90px] sm:blur-[110px]"></div>
+        <div class="pointer-events-none absolute top-1/4 left-1/4 sm:left-1/3 w-[300px] sm:w-[460px] lg:w-[560px] h-[220px] sm:h-[300px] lg:h-[340px] rounded-full bg-purple-700/35 blur-[100px] sm:blur-[120px]"></div>
+        <!-- Seamless Bottom Blend into Dark Studio Canvas -->
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 sm:h-28 bg-gradient-to-t from-[#0A0A0C] via-[#0A0A0C]/80 to-transparent"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-between min-h-[210px] sm:min-h-[280px] lg:min-h-[320px]">
+            <!-- Subtle Editorial Corner Meta -->
+            <div class="flex items-center justify-end text-[11px] sm:text-xs tracking-wide text-white/75 font-medium">
+                <span class="font-mono text-white/80">2026</span>
+            </div>
+
+            <!-- Centered Main Typography -->
+            <div class="my-auto py-6 sm:py-10 lg:py-12 text-center px-2">
+                <h1 id="hero-title" class="font-display font-extrabold text-3xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight text-white/95 max-w-4xl mx-auto leading-[1.08] drop-shadow-[0_6px_28px_rgba(12,4,24,0.45)]">
+                    JOHN LORD
+                </h1>
+                <p id="hero-tagline" class="mt-2 sm:mt-3 font-sans font-normal text-base sm:text-xl md:text-2xl tracking-wide text-purple-100/85">
+                    Reel &amp; Motion Graphics Editor
+                </p>
+            </div>
+
+            <!-- Subtle Bottom Caption -->
+            <p class="max-w-md mx-auto text-center text-[11px] sm:text-xs leading-relaxed text-purple-200/65 px-2">
+                High-retention vertical edits, kinetic typography, and custom motion graphics crafted for creators and brands.
+            </p>
+        </div>
+    </section>
+
+    <!-- 2. INTERACTIVE VIDEO PORTFOLIO SHOWCASE (PRIMARY CENTERPIECE) -->
+    <section id="work" class="pt-4 pb-16 sm:pt-8 sm:pb-24 lg:pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header & Responsive Filter Bar -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-8 sm:mb-10">
+                <div>
+                    <span class="text-[11px] sm:text-xs font-mono uppercase tracking-widest text-accent">Featured Reels</span>
+                    <h2 class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-white mt-1">
+                        Video Showcase
+                    </h2>
+                </div>
+
+                <!-- Category Filter Pills (Scrollable/Wrapped cleanly on Mobile & iPad) -->
+                <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 p-1.5 rounded-2xl bg-studio-surface border border-white/[0.08] w-full sm:w-auto">
+                    <button data-filter="all" class="filter-btn flex-1 sm:flex-initial px-3.5 sm:px-4 py-2.5 rounded-xl bg-accent text-white shadow text-xs sm:text-sm font-medium transition-all">
+                        All
+                    </button>
+                    <button data-filter="Reel Motion Graphics" class="filter-btn flex-1 sm:flex-initial px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-zinc-400 hover:text-white transition-all whitespace-nowrap">
+                        Motion Graphics
+                    </button>
+                    <button data-filter="Kinetic Typography" class="filter-btn flex-1 sm:flex-initial px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-zinc-400 hover:text-white transition-all whitespace-nowrap">
+                        Kinetic Typography
+                    </button>
+                </div>
+            </div>
+
+            <!-- Portfolio Grid (1 col on Mobile, 2 cols on iPad/Tablet, 3 cols on Desktop) -->
+            <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8 items-start">
+                <!-- Cards injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. STREAMLINED CONTACT / BOOKING SECTION -->
+    <section id="contact" class="py-14 sm:py-20 lg:py-24 border-t border-white/[0.06] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-start">
+                <!-- Left Info Column -->
+                <div class="lg:col-span-5 space-y-5 sm:space-y-6">
+                    <span class="text-xs font-mono uppercase tracking-widest text-accent">Work With Me</span>
+                    <h2 class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-white leading-tight">
+                        Let's edit your next reel.
+                    </h2>
+
+                    <!-- Direct Email Copy Card -->
+                    <div class="p-3.5 sm:p-4 rounded-2xl bg-studio-surface border border-white/[0.08] flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div class="w-10 h-10 rounded-xl bg-accent/15 flex items-center justify-center text-accent shrink-0">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="text-[10px] sm:text-[11px] font-mono text-zinc-400 uppercase">Direct Email</div>
+                                <div id="display-email" class="text-xs sm:text-sm font-semibold text-white truncate">jeyell0505@gmail.com</div>
+                            </div>
+                        </div>
+                        <button onclick="copyEmail()" id="copy-email-btn" class="px-3.5 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-xs font-semibold text-white shrink-0 transition-all flex items-center gap-1.5">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>Copy</span>
+                        </button>
+                    </div>
+
+                    <!-- Social Handles -->
+                    <div class="pt-1 sm:pt-2">
+                        <div class="text-xs font-mono text-zinc-400 uppercase mb-3">Socials</div>
+                        <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-3">
+                            <a href="https://www.instagram.com/jxy.el/" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-studio-surface hover:bg-studio-elevated border border-white/[0.08] text-sm text-zinc-300 hover:text-white transition-all flex items-center justify-center sm:justify-start gap-2.5">
+                                <i class="fa-brands fa-instagram text-pink-500 text-base"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://discord.com/users/870540217696796712" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-studio-surface hover:bg-studio-elevated border border-white/[0.08] text-sm text-zinc-300 hover:text-white transition-all flex items-center justify-center sm:justify-start gap-2.5">
+                                <i class="fa-brands fa-discord text-indigo-400 text-base"></i>
+                                <span>Discord</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Inquiry Form -->
+                <div class="lg:col-span-7">
+                    <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="p-5 sm:p-8 rounded-3xl bg-studio-surface border border-white/[0.08] space-y-4 sm:space-y-5 shadow-2xl">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                            <div>
+                                <label class="block text-xs font-mono uppercase text-zinc-400 mb-2">Your Name *</label>
+                                <input type="text" required placeholder="e.g. Jordan Mercer" class="w-full px-4 py-3 rounded-xl bg-[#0A0A0C] border border-white/10 text-base sm:text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-accent transition-colors">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-mono uppercase text-zinc-400 mb-2">Email Address *</label>
+                                <input type="email" required placeholder="jordan@company.com" class="w-full px-4 py-3 rounded-xl bg-[#0A0A0C] border border-white/10 text-base sm:text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-accent transition-colors">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-mono uppercase text-zinc-400 mb-2">Video Style</label>
+                            <select class="w-full px-4 py-3 rounded-xl bg-[#0A0A0C] border border-white/10 text-base sm:text-sm text-white focus:outline-none focus:border-accent transition-colors">
+                                <option value="Reel Motion Graphics">Reel Motion Graphics</option>
+                                <option value="YouTube Shorts Edit">YouTube Shorts Edit</option>
+                                <option value="Kinetic Typography / HUD">Kinetic Typography / HUD</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-mono uppercase text-zinc-400 mb-2">Project Details *</label>
+                            <textarea rows="3" required placeholder="Share your video idea, raw footage link, or reference style..." class="w-full px-4 py-3 rounded-xl bg-[#0A0A0C] border border-white/10 text-base sm:text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-accent transition-colors"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-accent hover:brightness-110 text-white font-semibold text-sm sm:text-base transition-all glow-accent flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Send Message</span>
+                        </button>
+
+                        <!-- Submission Confirmation Banner (Hidden by default) -->
+                        <div id="form-feedback" class="hidden p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+                            <div>
+                                <strong class="font-semibold text-white">Message sent!</strong> John Lord will get back to you shortly.
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-white/[0.06] text-center text-xs text-zinc-500">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 <span id="footer-brand-name" class="text-zinc-300 font-medium">John Lord</span>. All Rights Reserved.</p>
+            <p class="font-mono">Reel &amp; Motion Graphics Editor Portfolio</p>
+        </div>
+    </footer>
+
+    <!-- 4. INTERACTIVE VIDEO LIGHTBOX MODAL -->
+    <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/85 backdrop-blur-xl">
+        <div class="relative w-full max-w-5xl rounded-3xl bg-studio-surface border border-white/15 shadow-2xl overflow-hidden flex flex-col lg:flex-row max-h-[92vh]">
+            <!-- Close Button -->
+            <button onclick="closeVideoModal()" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-black/60 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center transition-all">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Left / Top: Interactive Simulated Studio Player or Embedded Video -->
+            <div class="lg:w-7/12 bg-[#070709] relative flex flex-col justify-between p-4 sm:p-6 border-b lg:border-b-0 lg:border-r border-white/10">
+                <!-- Top Player HUD -->
+                <div class="flex items-center justify-between text-xs font-mono text-zinc-400 mb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                        <span id="modal-player-badge">PREVIEW MONITOR • 60 FPS</span>
+                    </div>
+                    <!-- Before / After Breakdown Toggle -->
+                    <div class="flex items-center gap-1 p-1 rounded-xl bg-studio-surface border border-white/10">
+                        <button id="btn-mode-after" onclick="setBreakdownMode('after')" class="px-2.5 py-1 rounded-lg bg-accent text-white text-[11px] font-semibold transition-all">
+                            Final Edit
+                        </button>
+                        <button id="btn-mode-before" onclick="setBreakdownMode('before')" class="px-2.5 py-1 rounded-lg text-zinc-400 hover:text-white text-[11px] font-semibold transition-all">
+                            Raw Footage
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Viewport Container (Canvas Simulation OR Custom Video Embed) -->
+                <div id="modal-viewport" class="relative w-full aspect-video rounded-2xl overflow-hidden bg-black border border-white/10 flex items-center justify-center">
+                    <canvas id="studio-canvas" class="w-full h-full block"></canvas>
+                    <div id="embed-container" class="hidden w-full h-full"></div>
+
+                    <!-- Mode Overlay Tag -->
+                    <div id="breakdown-pill" class="pointer-events-none absolute top-3 left-3 px-3 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/15 text-[11px] font-mono text-cyan-300">
+                        AFTER: Motion Overlays + Color Grade + SFX
+                    </div>
+                </div>
+
+                <!-- Scrubber & Playback Controls -->
+                <div id="player-controls" class="mt-4 space-y-2.5">
+                    <div class="flex items-center gap-3">
+                        <button id="play-pause-btn" onclick="togglePlayback()" class="w-9 h-9 rounded-xl bg-accent hover:brightness-110 text-white flex items-center justify-center text-xs transition-all">
+                            <i class="fa-solid fa-pause"></i>
+                        </button>
+                        <div class="flex-1 h-2 rounded-full bg-white/10 overflow-hidden cursor-pointer" onclick="scrubTimeline(event)">
+                            <div id="timeline-progress" class="h-full bg-accent w-1/3 transition-all duration-75"></div>
+                        </div>
+                        <span id="timecode-display" class="text-xs font-mono text-zinc-400">00:08:14 / 00:24:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right / Bottom: Project Breakdown & Metadata -->
+            <div class="lg:w-5/12 p-6 sm:p-7 overflow-y-auto space-y-6">
+                <div>
+                    <span id="modal-category" class="px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-mono">
+                        Short-Form Reels
+                    </span>
+                    <h3 id="modal-title" class="font-display font-bold text-2xl text-white mt-3">
+                        Project Title
+                    </h3>
+                    <p id="modal-desc" class="text-sm text-zinc-400 mt-2 leading-relaxed">
+                        Detailed breakdown of the edit, pacing, and motion graphics techniques used.
+                    </p>
+                </div>
+
+                <!-- Production Specs Grid -->
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="p-3.5 rounded-2xl bg-[#0A0A0C] border border-white/[0.07]">
+                        <div class="text-[11px] font-mono text-zinc-500 uppercase">Format</div>
+                        <div id="modal-aspect" class="text-sm font-bold text-white mt-0.5">9:16 Vertical</div>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-[#0A0A0C] border border-white/[0.07]">
+                        <div class="text-[11px] font-mono text-zinc-500 uppercase">Category</div>
+                        <div id="modal-niche" class="text-sm font-bold text-white mt-0.5">Motion Design</div>
+                    </div>
+                </div>
+
+                <!-- Software Stack -->
+                <div>
+                    <div class="text-xs font-mono uppercase text-zinc-400 mb-2.5">Software &amp; Tools</div>
+                    <div id="modal-software" class="flex flex-wrap gap-2">
+                        <!-- Software badges injected -->
+                    </div>
+                </div>
+
+                <!-- CTA inside Modal -->
+                <div class="pt-2">
+                    <a href="#contact" onclick="closeVideoModal()" class="w-full py-3.5 rounded-2xl bg-accent hover:brightness-110 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-all">
+                        <span>Request an Edit Like This</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 left-5 z-50 hidden px-4 py-3 rounded-xl bg-studio-elevated border border-white/15 text-xs font-medium text-white shadow-2xl items-center gap-2.5">
+        <i class="fa-solid fa-circle-check text-cyan-400"></i>
+        <span id="toast-msg">Copied to clipboard!</span>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. INITIAL PORTFOLIO VIDEO DATA (YOUTUBE SHORTS)
+        // ==========================================
+        function extractYouTubeId(url) {
+            if (!url) return null;
+            const patterns = [
+                /youtube\.com\/shorts\/([a-zA-Z0-9_-]{11})/,
+                /youtube\.com\/watch\?v=([a-zA-Z0-9_-]{11})/,
+                /youtu\.be\/([a-zA-Z0-9_-]{11})/,
+                /youtube\.com\/embed\/([a-zA-Z0-9_-]{11})/
+            ];
+            for (const pattern of patterns) {
+                const match = url.match(pattern);
+                if (match && match[1]) return match[1];
+            }
+            return null;
+        }
+
+        const defaultProjects = [
+            {
+                id: 1,
+                title: "Motion Graphics Reel #01",
+                category: "Reel Motion Graphics",
+                aspect: "9:16",
+                niche: "Reel Motion Graphics",
+                software: ["After Effects", "Premiere Pro", "SFX"],
+                description: "High-retention vertical reel edit with custom keyframed motion graphics and sound design.",
+                gradient: "from-blue-950 via-slate-900 to-cyan-950",
+                videoUrl: "https://youtube.com/shorts/4v7YBFrgpM0?si=mAvD81f-9_FAdqg4"
+            },
+            {
+                id: 2,
+                title: "Motion Graphics Reel #02",
+                category: "Reel Motion Graphics",
+                aspect: "9:16",
+                niche: "Reel Motion Graphics",
+                software: ["After Effects", "Premiere Pro"],
+                description: "Dynamic short-form motion design with seamless transitions, kinetic text, and punchy pacing.",
+                gradient: "from-indigo-950 via-[#0E111A] to-blue-900",
+                videoUrl: "https://youtube.com/shorts/iX9Zbt6ybXc?si=TUf_Cl_xeEGRvfjP"
+            },
+            {
+                id: 3,
+                title: "Kinetic Typography Reel #03",
+                category: "Kinetic Typography",
+                aspect: "9:16",
+                niche: "Kinetic Typography",
+                software: ["After Effects", "Sound Design"],
+                description: "Fast-paced vertical reel featuring custom animated captions, HUD overlays, and crisp audio hits.",
+                gradient: "from-cyan-950 via-zinc-900 to-blue-950",
+                videoUrl: "https://youtube.com/shorts/R1nTKyXwGok?si=KM6WNaXWus8Sa1P2"
+            },
+            {
+                id: 4,
+                title: "Motion Graphics Reel #04",
+                category: "Reel Motion Graphics",
+                aspect: "9:16",
+                niche: "Reel Motion Graphics",
+                software: ["After Effects", "Premiere Pro"],
+                description: "Visual storytelling reel enhanced with bespoke motion graphics, speed ramps, and layered SFX.",
+                gradient: "from-slate-900 via-blue-950 to-zinc-900",
+                videoUrl: "https://youtube.com/shorts/j2UZKQJWK0s?si=YXS-JWBpeDFXyD93"
+            },
+            {
+                id: 5,
+                title: "Kinetic Typography Reel #05",
+                category: "Kinetic Typography",
+                aspect: "9:16",
+                niche: "Kinetic Typography",
+                software: ["After Effects", "Premiere Pro", "SFX"],
+                description: "Engaging short-form edit crafted with smooth graph-editor animations and bold visual hooks.",
+                gradient: "from-zinc-900 via-indigo-950 to-slate-950",
+                videoUrl: "https://youtube.com/shorts/whSN86n0XNE?si=sxEE-QGWnaMQ9o0i"
+            }
+        ];
+
+        let projects = [...defaultProjects];
+        let activeFilter = "all";
+        let currentModalProject = null;
+        let isPlaying = true;
+        let breakdownMode = "after"; // 'after' or 'before'
+        let animationFrameId = null;
+        let simProgress = 0.25;
+
+        // ==========================================
+        // 2. RENDER PORTFOLIO GRID & FILTERS
+        // ==========================================
+        function renderPortfolio() {
+            const grid = document.getElementById("portfolio-grid");
+            grid.innerHTML = "";
+
+            const filtered = activeFilter === "all"
+                ? projects
+                : projects.filter(p => p.category === activeFilter);
+
+            filtered.forEach(project => {
+                const isVertical = project.aspect === "9:16";
+                const aspectClass = isVertical ? "aspect-[9/16]" : "aspect-video";
+                const ytId = extractYouTubeId(project.videoUrl);
+                const thumbUrl = ytId ? `https://i.ytimg.com/vi/${ytId}/oar2.jpg` : "";
+                const fallbackThumbUrl = ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : "";
+
+                const card = document.createElement(ytId || project.videoUrl ? "a" : "article");
+                card.className = "video-card group cursor-pointer rounded-3xl bg-studio-surface border border-white/[0.08] overflow-hidden flex flex-col block";
+                if (project.videoUrl) {
+                    card.href = project.videoUrl;
+                    card.target = "_blank";
+                    card.rel = "noopener noreferrer";
+                } else {
+                    card.onclick = () => openVideoModal(project.id);
+                }
+
+                card.innerHTML = `
+                    <!-- Video Thumbnail Preview Container -->
+                    <div class="relative w-full ${aspectClass} bg-gradient-to-br ${project.gradient} overflow-hidden flex items-center justify-center p-5">
+                        ${thumbUrl ? `
+                            <img src="${thumbUrl}" onerror="this.onerror=null;this.src='${fallbackThumbUrl}';" alt="${project.title}" class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/50"></div>
+                        ` : `
+                            <div class="absolute inset-0 studio-grid opacity-50"></div>
+                        `}
+
+                        <!-- Overlay Badges & Play Button -->
+                        <div class="relative z-10 w-full h-full flex flex-col justify-between">
+                            <!-- Top Badges -->
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-mono text-zinc-200">
+                                    ${project.aspect}
+                                </span>
+                                <span class="px-2.5 py-1 rounded-lg bg-red-600/90 backdrop-blur-md border border-white/15 text-[10px] font-mono text-white flex items-center gap-1.5">
+                                    <i class="fa-brands fa-youtube"></i>
+                                    <span>YouTube</span>
+                                </span>
+                            </div>
+
+                            <!-- Center Play Orb + Animated Equalizer -->
+                            <div class="my-auto flex flex-col items-center">
+                                <div class="play-orb w-14 h-14 rounded-full bg-black/55 backdrop-blur-md border border-white/30 text-white flex items-center justify-center shadow-2xl transition-all duration-300">
+                                    <i class="fa-solid fa-play text-base ml-0.5"></i>
+                                </div>
+                                <div class="mt-3 flex items-end gap-1 h-4 opacity-80 group-hover:opacity-100 transition-opacity">
+                                    <span class="eq-bar w-1 bg-cyan-400 rounded-full"></span>
+                                    <span class="eq-bar w-1 bg-white rounded-full"></span>
+                                    <span class="eq-bar w-1 bg-cyan-400 rounded-full"></span>
+                                    <span class="eq-bar w-1 bg-white rounded-full"></span>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Software Tag Strip -->
+                            <div class="flex items-center justify-between text-[11px] font-mono text-zinc-200 bg-black/65 backdrop-blur-md px-3 py-2 rounded-xl border border-white/10">
+                                <span>${project.software[0] || 'After Effects'}</span>
+                                <span class="text-cyan-400 flex items-center gap-1">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card Footer Info -->
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="text-[11px] font-mono text-accent uppercase tracking-wider">${project.category}</div>
+                            <h3 class="font-display font-bold text-lg text-white mt-1 group-hover:text-cyan-300 transition-colors">
+                                ${project.title}
+                            </h3>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Category Filter Click Listeners
+        document.querySelectorAll(".filter-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".filter-btn").forEach(b => {
+                    b.classList.remove("bg-accent", "text-white", "shadow");
+                    b.classList.add("text-zinc-400");
+                });
+                btn.classList.add("bg-accent", "text-white", "shadow");
+                btn.classList.remove("text-zinc-400");
+
+                activeFilter = btn.getAttribute("data-filter");
+                renderPortfolio();
+            });
+        });
+
+        // ==========================================
+        // 3. INTERACTIVE VIDEO LIGHTBOX & CANVAS SIMULATOR
+        // ==========================================
+        function openVideoModal(projectId) {
+            const project = projects.find(p => p.id === projectId);
+            if (!project) return;
+            currentModalProject = project;
+
+            // Populate Metadata
+            document.getElementById("modal-category").textContent = project.category;
+            document.getElementById("modal-title").textContent = project.title;
+            document.getElementById("modal-desc").textContent = project.description;
+            document.getElementById("modal-niche").textContent = project.niche;
+            document.getElementById("modal-aspect").textContent = project.aspect;
+
+            const swContainer = document.getElementById("modal-software");
+            swContainer.innerHTML = project.software.map(sw => `
+                <span class="px-3 py-1.5 rounded-xl bg-[#0A0A0C] border border-white/10 text-xs font-mono text-zinc-200">
+                    ${sw}
+                </span>
+            `).join("");
+
+            // Reset Playback State
+            setBreakdownMode("after");
+            isPlaying = true;
+            updatePlayPauseIcon();
+
+            const canvas = document.getElementById("studio-canvas");
+            const embedContainer = document.getElementById("embed-container");
+            const playerControls = document.getElementById("player-controls");
+
+            // Check if user supplied a custom embed/video URL
+            if (project.videoUrl && project.videoUrl.trim() !== "") {
+                canvas.classList.add("hidden");
+                playerControls.classList.add("hidden");
+                embedContainer.classList.remove("hidden");
+                embedContainer.innerHTML = buildEmbedHTML(project.videoUrl);
+            } else {
+                embedContainer.classList.add("hidden");
+                embedContainer.innerHTML = "";
+                canvas.classList.remove("hidden");
+                playerControls.classList.remove("hidden");
+                startCanvasSimulation();
+            }
+
+            const modal = document.getElementById("video-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        function buildEmbedHTML(url) {
+            let embedUrl = url;
+            if (url.includes("youtube.com/watch?v=")) {
+                const id = url.split("v=")[1].split("&")[0];
+                embedUrl = `https://www.youtube.com/embed/${id}?autoplay=1`;
+            } else if (url.includes("youtu.be/")) {
+                const id = url.split("youtu.be/")[1].split("?")[0];
+                embedUrl = `https://www.youtube.com/embed/${id}?autoplay=1`;
+            } else if (url.includes("youtube.com/shorts/")) {
+                const id = url.split("shorts/")[1].split("?")[0];
+                embedUrl = `https://www.youtube.com/embed/${id}?autoplay=1`;
+            } else if (url.includes("drive.google.com/file/d/")) {
+                const id = url.split("/d/")[1].split("/")[0];
+                embedUrl = `https://drive.google.com/file/d/${id}/preview`;
+            }
+
+            if (url.endsWith(".mp4") || url.endsWith(".webm")) {
+                return `<video src="${url}" controls autoplay loop class="w-full h-full object-contain"></video>`;
+            }
+            return `<iframe src="${embedUrl}" class="w-full h-full border-0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById("video-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+            if (animationFrameId) {
+                cancelAnimationFrame(animationFrameId);
+                animationFrameId = null;
+            }
+            const embedContainer = document.getElementById("embed-container");
+            if (embedContainer) {
+                embedContainer.innerHTML = "";
+            }
+        }
+
+        function setBreakdownMode(mode) {
+            breakdownMode = mode;
+            const btnAfter = document.getElementById("btn-mode-after");
+            const btnBefore = document.getElementById("btn-mode-before");
+            const pill = document.getElementById("breakdown-pill");
+
+            if (mode === "after") {
+                btnAfter.classList.add("bg-accent", "text-white");
+                btnAfter.classList.remove("text-zinc-400");
+                btnBefore.classList.remove("bg-accent", "text-white");
+                btnBefore.classList.add("text-zinc-400");
+                pill.textContent = "AFTER: Motion Overlays + Color Grade + SFX";
+                pill.className = "pointer-events-none absolute top-3 left-3 px-3 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/15 text-[11px] font-mono text-cyan-300";
+            } else {
+                btnBefore.classList.add("bg-accent", "text-white");
+                btnBefore.classList.remove("text-zinc-400");
+                btnAfter.classList.remove("bg-accent", "text-white");
+                btnAfter.classList.add("text-zinc-400");
+                pill.textContent = "BEFORE: Unedited Raw Timeline";
+                pill.className = "pointer-events-none absolute top-3 left-3 px-3 py-1 rounded-lg bg-black/70 backdrop-blur-md border border-white/15 text-[11px] font-mono text-zinc-300";
+            }
+        }
+
+        function togglePlayback() {
+            isPlaying = !isPlaying;
+            updatePlayPauseIcon();
+        }
+
+        function updatePlayPauseIcon() {
+            const btn = document.getElementById("play-pause-btn");
+            if (btn) {
+                btn.innerHTML = isPlaying
+                    ? '<i class="fa-solid fa-pause"></i>'
+                    : '<i class="fa-solid fa-play ml-0.5"></i>';
+            }
+        }
+
+        function scrubTimeline(event) {
+            const rect = event.currentTarget.getBoundingClientRect();
+            const clickX = event.clientX - rect.left;
+            simProgress = Math.max(0, Math.min(1, clickX / rect.width));
+            document.getElementById("timeline-progress").style.width = `${simProgress * 100}%`;
+        }
+
+        function startCanvasSimulation() {
+            const canvas = document.getElementById("studio-canvas");
+            if (!canvas) return;
+            const ctx = canvas.getContext("2d");
+
+            if (animationFrameId) {
+                cancelAnimationFrame(animationFrameId);
+            }
+
+            let t = 0;
+
+            function renderFrame() {
+                const parent = canvas.parentElement;
+                if (parent && (canvas.width !== parent.clientWidth || canvas.height !== parent.clientHeight)) {
+                    canvas.width = parent.clientWidth;
+                    canvas.height = parent.clientHeight;
+                }
+
+                const w = canvas.width;
+                const h = canvas.height;
+
+                if (isPlaying) {
+                    t += 0.04;
+                    simProgress = (simProgress + 0.002) % 1;
+                    const progressEl = document.getElementById("timeline-progress");
+                    if (progressEl) {
+                        progressEl.style.width = `${simProgress * 100}%`;
+                    }
+                    const totalSecs = 24;
+                    const currSecs = Math.floor(simProgress * totalSecs);
+                    const frames = Math.floor((simProgress * totalSecs * 60) % 60);
+                    const tcEl = document.getElementById("timecode-display");
+                    if (tcEl) {
+                        tcEl.textContent = `00:${String(currSecs).padStart(2, "0")}:${String(frames).padStart(2, "0")} / 00:24:00`;
+                    }
+                }
+
+                ctx.clearRect(0, 0, w, h);
+
+                if (breakdownMode === "before") {
+                    // Raw Flat Log Footage Preview
+                    ctx.fillStyle = "#18181B";
+                    ctx.fillRect(0, 0, w, h);
+
+                    ctx.strokeStyle = "rgba(255, 255, 255, 0.08)";
+                    ctx.lineWidth = 1;
+                    ctx.strokeRect(24, 24, w - 48, h - 48);
+
+                    ctx.fillStyle = "#A1A1AA";
+                    ctx.font = "600 13px 'JetBrains Mono', monospace";
+                    ctx.fillText("RAW_CAM_A004.MOV • FLAT LOG PROFILE", 40, 52);
+
+                    // Flat Waveform
+                    ctx.strokeStyle = "#71717A";
+                    ctx.lineWidth = 2;
+                    ctx.beginPath();
+                    for (let x = 40; x < w - 40; x += 6) {
+                        const y = h / 2 + Math.sin(x * 0.03 + t) * 14;
+                        if (x === 40) ctx.moveTo(x, y);
+                        else ctx.lineTo(x, y);
+                    }
+                    ctx.stroke();
+                } else {
+                    // Graded & Motion-Enhanced Final Edit
+                    const grad = ctx.createLinearGradient(0, 0, w, h);
+                    grad.addColorStop(0, "#090D16");
+                    grad.addColorStop(0.5, "#0F172A");
+                    grad.addColorStop(1, "#082F49");
+                    ctx.fillStyle = grad;
+                    ctx.fillRect(0, 0, w, h);
+
+                    // Subtle Grid
+                    ctx.strokeStyle = "rgba(56, 189, 248, 0.08)";
+                    ctx.lineWidth = 1;
+                    for (let gx = 0; gx < w; gx += 36) {
+                        ctx.beginPath();
+                        ctx.moveTo(gx, 0);
+                        ctx.lineTo(gx, h);
+                        ctx.stroke();
+                    }
+
+                    // Dynamic Chart / Motion Curve
+                    ctx.strokeStyle = "#06B6D4";
+                    ctx.lineWidth = 3;
+                    ctx.beginPath();
+                    for (let x = 40; x < w * 0.48; x += 4) {
+                        const y = h * 0.62 - (x * 0.25) + Math.sin(x * 0.05 + t * 1.4) * 16;
+                        if (x === 40) ctx.moveTo(x, y);
+                        else ctx.lineTo(x, y);
+                    }
+                    ctx.stroke();
+
+                    // Floating Motion Callout Card
+                    const cardX = w * 0.52 + Math.sin(t * 0.5) * 8;
+                    const cardY = h * 0.24 + Math.cos(t * 0.5) * 5;
+                    ctx.fillStyle = "rgba(20, 20, 28, 0.88)";
+                    ctx.strokeStyle = "#1E4FD8";
+                    ctx.lineWidth = 1.5;
+                    ctx.beginPath();
+                    ctx.roundRect(cardX, cardY, 175, 58, 12);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    ctx.fillStyle = "#38BDF8";
+                    ctx.font = "bold 10px 'JetBrains Mono', monospace";
+                    ctx.fillText("MOTION OVERLAY • 60FPS", cardX + 12, cardY + 22);
+                    ctx.fillStyle = "#FFFFFF";
+                    ctx.font = "bold 14px 'Plus Jakarta Sans', sans-serif";
+                    ctx.fillText("3D KEYFRAME HUD", cardX + 12, cardY + 42);
+
+                    // Kinetic Caption Bar at Bottom
+                    const words = ["JOHN", "LORD", "STUDIO", "MOTION", "DESIGN"];
+                    const activeIdx = Math.floor((simProgress * 15) % words.length);
+                    ctx.font = "800 22px 'Plus Jakarta Sans', sans-serif";
+                    ctx.textAlign = "center";
+                    ctx.fillStyle = "#FFFFFF";
+                    ctx.fillText(words[activeIdx], w / 2, h - 34);
+                    ctx.textAlign = "left";
+                }
+
+                animationFrameId = requestAnimationFrame(renderFrame);
+            }
+
+            renderFrame();
+        }
+
+        // ==========================================
+        // 4. CONTACT FORM & CLIPBOARD UTILITIES
+        // ==========================================
+        function copyEmail() {
+            const emailText = document.getElementById("display-email").textContent;
+            const tempInput = document.createElement("textarea");
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            const btn = document.getElementById("copy-email-btn");
+            btn.innerHTML = '<i class="fa-solid fa-check text-emerald-400"></i><span>Copied</span>';
+            showToast(`Copied ${emailText} to clipboard!`);
+
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fa-regular fa-copy"></i><span>Copy</span>';
+            }, 2200);
+        }
+
+        function handleBookingSubmit(e) {
+            e.preventDefault();
+            const feedback = document.getElementById("form-feedback");
+            feedback.classList.remove("hidden");
+            e.target.reset();
+            showToast("Project inquiry sent successfully!");
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            document.getElementById("toast-msg").textContent = msg;
+            toast.classList.remove("hidden");
+            toast.classList.add("flex");
+            setTimeout(() => {
+                toast.classList.add("hidden");
+                toast.classList.remove("flex");
+            }, 2800);
+        }
+
+        // Close modal on Escape key
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") {
+                closeVideoModal();
+            }
+        });
+
+        // Initial Render on Page Load
+        window.addEventListener("DOMContentLoaded", () => {
+            renderPortfolio();
+        });
+    </script>
+</body>
+</html>
